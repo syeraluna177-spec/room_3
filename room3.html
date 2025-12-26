@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Diri</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #1f2933, #111827);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .profile-card {
+            background: #111827;
+            border-radius: 18px;
+            padding: 35px 30px;
+            max-width: 420px;
+            width: 100%;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+            text-align: center;
+        }
+
+        .profile-card img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid #4a6cf7;
+        }
+
+        .profile-card h1 {
+            font-size: 26px;
+            margin-bottom: 6px;
+        }
+
+        .profile-card h3 {
+            font-size: 14px;
+            font-weight: normal;
+            color: #9ca3af;
+            margin-bottom: 25px;
+        }
+
+        .info {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .info p {
+            margin: 10px 0;
+            font-size: 14px;
+            color: #d1d5db;
+        }
+
+        .info span {
+            color: #9ca3af;
+        }
+
+        .action {
+            display: block;
+            text-decoration: none;
+            background: #4a6cf7;
+            color: white;
+            padding: 14px;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .action:hover {
+            background: #3b5bdb;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <!-- Ganti foto -->
+        <img src="https://via.placeholder.com/150" alt="Foto Profil">
+
+        <h1>Nama Lengkap</h1>
+        <h3>Pelajar | Web Enthusiast</h3>
+
+        <div class="info">
+            <p><span>📍 Alamat:</span> Indonesia</p>
+            <p><span>🎂 Umur:</span> 18 Tahun</p>
+            <p><span>📧 Email:</span> emailkamu@gmail.com</p>
+            <p><span>📱 WhatsApp:</span> 08xxxxxxxxxx</p>
+        </div>
+
+        <a href="#" class="action">
+            Hubungi Saya
+        </a>
+
+        <footer>
+            © 2025 Data Diri
+        </footer>
+    </div>
+
+</body>
+</html>
